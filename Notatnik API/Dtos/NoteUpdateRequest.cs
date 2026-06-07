@@ -1,0 +1,6 @@
+﻿namespace Notatnik_API.Dtos;
+
+public class NoteUpdateRequest
+{
+    public string Content { get; set; } = string.Empty;
+}
